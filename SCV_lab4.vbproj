@@ -110,6 +110,9 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="exercise1.resx">
+      <DependentUpon>exercise1.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="exercise2.resx">
       <DependentUpon>exercise2.vb</DependentUpon>
     </EmbeddedResource>
