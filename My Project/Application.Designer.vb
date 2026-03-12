@@ -32,7 +32,7 @@ Namespace My
         
         <Global.System.Diagnostics.DebuggerStepThroughAttribute()>  _
         Protected Overrides Sub OnCreateMainForm()
-            Me.MainForm = Global.SCV_lab4.exercise1
+            Me.MainForm = Global.SCV_lab4.sam_rab
         End Sub
         
         <Global.System.Diagnostics.DebuggerStepThroughAttribute()>  _
